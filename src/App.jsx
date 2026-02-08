@@ -6,7 +6,13 @@ function App() {
       <header className="App-header">
         <img src="Octocat.png" className="App-logo" alt="logo" />
         <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
+          GitHub Codespaces + Cats <span className="heart">♥️</span> React
+        </p>
+        {/* Add a cat poem */}
+        <p>
+          Cats are curious,
+          Whiskers twitching with delight,
+          Paws dance in moonlight.
         </p>
         <p className="small">
           Edit <code>src/App.jsx</code> and save to reload.
