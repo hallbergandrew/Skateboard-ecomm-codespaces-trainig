@@ -56,3 +56,7 @@ React + Vite SPA for Commonwealth Skateboards e-commerce site. Two-page app (pro
 **New routes:** Add `<Route>` in App.jsx and create component in `src/pages/`. Use `useParams()` for route params, `useNavigate()` for programmatic navigation.
 
 **Accessibility fixes:** Reference [spec.md](spec.md) for specific WCAG requirements. All interactive elements must be keyboard accessible and properly labeled.
+
+## Agents
+
+[.github/agents/](.github/agents/) contains Copilot agent definitions for specialized assistance (e.g., accessibility expert for WCAG guidance).
